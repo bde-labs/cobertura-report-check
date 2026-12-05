@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cobertura-report-check"
+version = "0.1.0"
+description = "Combine saved Cobertura XML reports and count each source line once."
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["cobertura", "xml", "coverage", "line-coverage", "cli", "offline"]
+
+[project.scripts]
+cobertura-report-check = "cobertura_report_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/cobertura-report-check"
+Repository = "https://github.com/bde-labs/cobertura-report-check"
+Issues = "https://github.com/bde-labs/cobertura-report-check/issues"
