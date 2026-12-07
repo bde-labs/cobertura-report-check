@@ -36,4 +36,6 @@ The checker runs offline. It does not run tests or upload reports. It counts lin
 
 ## Contributing
 
-Issues, fixtures, and pull requests are welcome. Please open issues at https://github.com/bde-labs/cobertura-report-check/issues and run `bash check` before submitting changes.
+Issues, fixtures, and pull requests are welcome. Run `bash check` before submitting changes.
+
+Report bugs or request checks at https://github.com/bde-labs/cobertura-report-check/issues. Ask questions and share fixtures at https://github.com/bde-labs/cobertura-report-check/discussions.
