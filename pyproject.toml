@@ -6,9 +6,24 @@ build-backend = "setuptools.build_meta"
 name = "cobertura-report-check"
 version = "0.1.0"
 description = "Combine saved Cobertura XML reports and count each source line once."
+readme = "README.md"
 requires-python = ">=3.9"
 license = "MIT"
 keywords = ["cobertura", "xml", "coverage", "line-coverage", "cli", "offline"]
+dependencies = []
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Testing",
+  "Topic :: Software Development :: Quality Assurance",
+]
 
 [project.scripts]
 cobertura-report-check = "cobertura_report_check.cli:main"
